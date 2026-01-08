@@ -1,0 +1,16 @@
+{
+  "extends": "solhint:recommended",
+  "rules": {
+    "compiler-version": ["error", "^0.8.20"],
+    "func-visibility": ["warn", { "ignoreConstructors": true }],
+    "no-empty-blocks": "warn",
+    "no-unused-vars": "warn",
+    "const-name-snakecase": "warn",
+    "event-name-camelcase": "warn",
+    "func-name-mixedcase": "warn",
+    "var-name-mixedcase": "warn",
+    "quotes": ["error", "double"],
+    "max-line-length": ["warn", 120],
+    "reason-string": ["warn", { "maxLength": 64 }]
+  }
+}

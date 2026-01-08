@@ -1,0 +1,46 @@
+export const NFT_ABI = [
+  'function balanceOf(address owner) view returns (uint256)',
+  'function tokenOfOwnerByIndex(address owner, uint256 index) view returns (uint256)',
+  'function ownerOf(uint256 tokenId) view returns (address)',
+  'function approve(address to, uint256 tokenId)',
+  'function getApproved(uint256 tokenId) view returns (address)',
+  'function isApprovedForAll(address owner, address operator) view returns (bool)',
+  'function setApprovalForAll(address operator, bool approved)',
+  'function mint() payable returns (uint256)',
+  'function mintBatch(uint256 quantity) payable returns (uint256[])',
+  'function mintPrice() view returns (uint256)',
+  'event Transfer(address indexed from, address indexed to, uint256 indexed tokenId)',
+  'event Approval(address indexed owner, address indexed approved, uint256 indexed tokenId)',
+];
+
+export const STAKING_ABI = [
+  'function stake(uint256 tokenId)',
+  'function stakeBatch(uint256[] calldata tokenIds)',
+  'function unstake(uint256 tokenId)',
+  'function unstakeBatch(uint256[] calldata tokenIds)',
+  'function claimRewards()',
+  'function getPendingRewards(address user) view returns (uint256)',
+  'function getPendingRewardsForToken(uint256 tokenId) view returns (uint256)',
+  'function getStakedTokens(address user) view returns (uint256[])',
+  'function getStakingInfo(address user) view returns (uint256[] tokenIds, uint256[] stakedAt, uint256[] pendingRewards)',
+  'function stakes(uint256 tokenId) view returns (address owner, uint256 stakedAt, uint256 lastClaimTime)',
+  'function totalStaked() view returns (uint256)',
+  'function REWARD_RATE() view returns (uint256)',
+  'function paused() view returns (bool)',
+  'event Staked(address indexed user, uint256 indexed tokenId, uint256 timestamp)',
+  'event Unstaked(address indexed user, uint256 indexed tokenId, uint256 timestamp)',
+  'event RewardsClaimed(address indexed user, uint256 amount, uint256 timestamp)',
+];
+
+export const REWARD_TOKEN_ABI = [
+  'function name() view returns (string)',
+  'function symbol() view returns (string)',
+  'function decimals() view returns (uint8)',
+  'function totalSupply() view returns (uint256)',
+  'function balanceOf(address account) view returns (uint256)',
+  'function transfer(address to, uint256 amount) returns (bool)',
+  'function allowance(address owner, address spender) view returns (uint256)',
+  'function approve(address spender, uint256 amount) returns (bool)',
+  'event Transfer(address indexed from, address indexed to, uint256 value)',
+  'event Approval(address indexed owner, address indexed spender, uint256 value)',
+];
